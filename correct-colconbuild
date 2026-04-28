@@ -1,0 +1,5 @@
+ros2 daemon stop || true
+sudo fuser -kv build install log 2>/dev/null || true
+sudo mv build   build._old_$(date +%s) 2>/dev/null || true
+sudo mv install install._old_$(date +%s) 2>/dev/null || true
+sudo mv log     log._old_$(date +%s)   2>/dev/null || true
